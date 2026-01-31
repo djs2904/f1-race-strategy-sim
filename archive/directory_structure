@@ -1,0 +1,29 @@
+f1/
+├── normalized_data/              # ✓ Core normalized CSV database
+│   ├── seasons.csv               # Racing years (2021-2024)
+│   ├── circuits.csv              # 29 race circuits with properties
+│   ├── teams.csv                 # 13 F1 constructor teams
+│   ├── drivers.csv               # 36 drivers with identifiers
+│   ├── grand_prix.csv            # 90 races with weather data
+│   ├── driver_seasons.csv        # Driver-team-season mappings
+│   ├── race_entries.csv          # Driver participation in races
+│   ├── stints.csv                # Tyre strategy stints
+│   ├── lap_times.csv             # 105k+ lap records (FACT table)
+│   └── pit_stops.csv             # 7k+ pit stop records
+│
+├── data_loader.py                # Load & merge normalized tables
+├── data_validation.py            # Validate referential integrity
+├── feature_engineering.py        # Create ML features
+├── pipeline.py                   # Main ETL orchestration
+│
+├── cleaned_dataset.csv           # Output: ML-ready unified view
+├── features_dataset.csv          # Output: Feature matrix for models
+│
+├── models/
+│   └── quick_start_predictor.py  # XGBoost example model
+│
+├── sample_queries.py             # Query library (post-Q3 strategy)
+├── explore_data.py               # Demo/exploration script
+│
+├── f1_race_data_complete.csv     # Historical race telemetry (2021-2024)
+└── README.txt                    # Documentation
